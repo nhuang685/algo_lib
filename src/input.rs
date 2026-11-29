@@ -35,6 +35,22 @@ impl<R: io::BufRead> UnsafeScanner<R> {
             }
         }
     }
+
+    pub fn usz(&mut self) -> usize {
+        self.token()
+    }
+    pub fn i32(&mut self) -> usize {
+        self.token()
+    }
+    pub fn i64(&mut self) -> usize {
+        self.token()
+    }
+    pub fn u32(&mut self) -> usize {
+        self.token()
+    }
+    pub fn u64(&mut self) -> usize {
+        self.token()
+    }
 }
 
 pub fn scanner_from_file(filename: &str) -> UnsafeScanner<io::BufReader<std::fs::File>> {
