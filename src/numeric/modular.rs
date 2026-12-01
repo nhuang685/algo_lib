@@ -247,3 +247,5 @@ create_value!(V1e9_7, pub v1e9_7: u32 = 1_000_000_007);
 pub type Mint1e9_7 = Modular<V1e9_7>;
 create_value!(V998244353, pub v998244353: u32 = 998_244_353);
 pub type Mint998244353 = Modular<V998244353>;
+
+pub mod combo;
